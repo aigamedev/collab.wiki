@@ -1,5 +1,7 @@
+# Student Internships in Game AI
+
 Advice for students to secure internships it game development studios.
 
-## Being Recommendable
+## 1. Being Recommendable
 
-## Securing Recommendations
+## 2. Securing Recommendations
